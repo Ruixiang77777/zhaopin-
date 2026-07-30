@@ -1,0 +1,12 @@
+# 解压
+mkdir zhaopin
+cd zhaopin
+tar -xzf recruitment-assistant.tar.gz
+
+# 推送到你的仓库
+git init
+git add .
+git commit -m "Initial commit: 招聘业务提需助手"
+git branch -M main
+git remote add origin https://github.com/Ruixiang77777/zhaopin-.git
+git push -u origin main
